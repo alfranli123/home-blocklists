@@ -1,9 +1,9 @@
 # Spamhaus DROP List (IPv4) - data from The Spamhaus Project
 # (c) 2026 The Spamhaus Project SLU
-# Spamhaus list timestamp: 2026-11-21 12:56:44 UTC
+# Spamhaus list timestamp: 2026-11-21 17:56:44 UTC
 # Source: https://www.spamhaus.org/drop/drop_v4.json
 # Terms: https://www.spamhaus.org/drop/terms/
-# Ranges: 1618 (collapsed from 1753 records)
+# Ranges: 1617 (collapsed from 1752 records)
 1.10.16.0/20
 1.19.0.0/16
 1.32.128.0/18
@@ -896,7 +896,6 @@
 185.66.220.0/22
 185.68.152.0/22
 185.81.68.0/24
-185.84.157.0/24
 185.93.89.0/24
 185.100.120.0/22
 185.110.0.0/22
